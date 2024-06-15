@@ -1,4 +1,5 @@
-I developed this to convert a particular MW wiki (the BOINC user's manual).
+I developed this script to convert a particular MW wiki (the BOINC user's manual)
+to Github markdown format.
 It may require some tweaking to work for you.
 If you make a general improvement, please submit a PR.
 
