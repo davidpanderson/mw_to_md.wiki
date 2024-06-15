@@ -56,9 +56,13 @@ Run this:
 
       /bin/cp images/* ~/repo.wiki/images
 
-* Commit and push
+* Add files
 
       cd ~/repo.wiki
+      git add images/* *.md
+
+* Commit and push
+
       git commit
       git push
 
