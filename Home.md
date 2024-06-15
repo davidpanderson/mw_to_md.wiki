@@ -69,6 +69,7 @@ Run this:
 * Go to the Github wiki and check the pages.
 
 You may have to make minor changes to your MW files
-to get the script to work.
-For example, in some cases [ characters are incorrectly interpreted as links,
-and you must change them.
+to get the script to work:
+
+* Resolve REDIRECTS
+* In some cases [ characters are incorrectly interpreted as links, and you must change them.
